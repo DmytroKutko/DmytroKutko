@@ -37,7 +37,7 @@ I build it with AI agents. Their instructions and skills are in the repository n
 <picture><img src="tech/claude-code.png" alt="Claude Code" title="Claude Code" width="96"></picture>
 <picture><img src="tech/codex.png" alt="Codex" title="Codex" width="96"></picture>
 <picture><img src="tech/antigravity.png" alt="Antigravity" title="Antigravity" width="96"></picture>
-<picture><img src="tech/agent-skills.png" alt="Shared agent skills" title="Shared agent skills" width="96"></picture>
+<picture><img src="tech/orchestration.png" alt="Agent orchestration" title="Agent orchestration" width="96"></picture>
 
 ### Social media
 
