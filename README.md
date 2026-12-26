@@ -17,11 +17,26 @@ I build it with AI agents. Their instructions and skills are in the repository n
 
 ### What I work with
 
-<table>
-<tr><td><b>Mobile</b></td><td>Flutter, Dart, Flame, Kotlin, Jetpack Compose</td></tr>
-<tr><td><b>Backend</b></td><td>Supabase, Firebase, PostgreSQL, Node.js</td></tr>
-<tr><td><b>AI tools</b></td><td>Claude Code, Codex, shared agent skills</td></tr>
-</table>
+**Mobile**
+
+<picture><img src="tech/flutter.png" alt="Flutter" title="Flutter" width="96"></picture>
+<picture><img src="tech/dart.png" alt="Dart" title="Dart" width="96"></picture>
+<picture><img src="tech/flame.png" alt="Flame" title="Flame" width="96"></picture>
+<picture><img src="tech/kotlin.png" alt="Kotlin" title="Kotlin" width="96"></picture>
+<picture><img src="tech/compose.png" alt="Jetpack Compose" title="Jetpack Compose" width="96"></picture>
+
+**Backend**
+
+<picture><img src="tech/supabase.png" alt="Supabase" title="Supabase" width="96"></picture>
+<picture><img src="tech/firebase.png" alt="Firebase" title="Firebase" width="96"></picture>
+<picture><img src="tech/postgresql.png" alt="PostgreSQL" title="PostgreSQL" width="96"></picture>
+<picture><img src="tech/nodejs.png" alt="Node.js" title="Node.js" width="96"></picture>
+
+**AI tools**
+
+<picture><img src="tech/claude-code.png" alt="Claude Code" title="Claude Code" width="96"></picture>
+<picture><img src="tech/codex.png" alt="Codex" title="Codex" width="96"></picture>
+<picture><img src="tech/agent-skills.png" alt="Shared agent skills" title="Shared agent skills" width="96"></picture>
 
 ### Social media
 
