@@ -10,10 +10,8 @@ An online card game with one codebase for Android, iOS, web and Linux. The clien
 
 I build it with AI agents. Their instructions and skills are in the repository next to the code.
 
-**[Play in the browser](https://dmytrokutko.github.io/street_bridge/)**<br>
-[Android APK](https://github.com/DmytroKutko/street_bridge/releases/latest/download/street-bridge.apk)<br>
-[Source code](https://github.com/DmytroKutko/street_bridge)<br>
-[YouTube](https://www.youtube.com/@dmytrokutkodev)
+<a href="https://dmytrokutko.github.io/street_bridge/"><img src="icons/play.png" alt="Play in the browser" width="172"></a> <a href="https://github.com/DmytroKutko/street_bridge/releases/latest/download/street-bridge.apk"><img src="icons/android.png" alt="Android APK" width="172"></a><br>
+<a href="https://github.com/DmytroKutko/street_bridge"><img src="icons/source.png" alt="Source code" width="172"></a> <a href="https://www.youtube.com/@dmytrokutkodev"><img src="icons/youtube.png" alt="YouTube" width="172"></a>
 
 <br clear="right">
 
@@ -25,4 +23,6 @@ I build it with AI agents. Their instructions and skills are in the repository n
 <tr><td><b>AI tools</b></td><td>Claude Code, Codex, shared agent skills</td></tr>
 </table>
 
-[LinkedIn](https://www.linkedin.com/in/dmytro-kutko)
+### Social media
+
+<a href="https://www.linkedin.com/in/dmytro-kutko"><img src="icons/linkedin.png" alt="LinkedIn" width="172"></a> <a href="https://www.youtube.com/@dmytrokutkodev"><img src="icons/youtube.png" alt="YouTube" width="172"></a>
