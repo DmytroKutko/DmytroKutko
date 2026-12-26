@@ -19,10 +19,10 @@ I build it with AI agents. Their instructions and skills are in the repository n
 
 ### What I work with
 
-| | |
-| --- | --- |
-| **Mobile** | Flutter, Dart, Flame, Kotlin, Jetpack Compose |
-| **Backend** | Supabase, Firebase, PostgreSQL, Node.js |
-| **AI tools** | Claude Code, Codex, shared agent skills |
+<table>
+<tr><td><b>Mobile</b></td><td>Flutter, Dart, Flame, Kotlin, Jetpack Compose</td></tr>
+<tr><td><b>Backend</b></td><td>Supabase, Firebase, PostgreSQL, Node.js</td></tr>
+<tr><td><b>AI tools</b></td><td>Claude Code, Codex, shared agent skills</td></tr>
+</table>
 
 [LinkedIn](https://www.linkedin.com/in/dmytro-kutko)
