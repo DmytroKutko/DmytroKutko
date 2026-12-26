@@ -12,7 +12,8 @@ I build it with AI agents. Their instructions and skills are in the repository n
 
 **[Play in the browser](https://dmytrokutko.github.io/street_bridge/)**<br>
 [Android APK](https://github.com/DmytroKutko/street_bridge/releases/latest/download/street-bridge.apk)<br>
-[Source code](https://github.com/DmytroKutko/street_bridge)
+[Source code](https://github.com/DmytroKutko/street_bridge)<br>
+[YouTube](https://www.youtube.com/@dmytrokutkodev)
 
 <br clear="right">
 
@@ -23,6 +24,5 @@ I build it with AI agents. Their instructions and skills are in the repository n
 | **Mobile** | Flutter, Dart, Flame, Kotlin, Jetpack Compose |
 | **Backend** | Supabase, Firebase, PostgreSQL, Node.js |
 | **AI tools** | Claude Code, Codex, shared agent skills |
-| **Learning now** | Java and Spring Boot, by building [OwlNest](https://github.com/DmytroKutko/owlnest-backend) |
 
 [LinkedIn](https://www.linkedin.com/in/dmytro-kutko)
