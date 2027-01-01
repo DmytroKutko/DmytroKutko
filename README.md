@@ -17,7 +17,7 @@ I build it with AI agents. Their instructions and skills are in the repository n
 
 ### Dots Game
 
-<a href="https://dmytrokutko.github.io/dots_game/"><img src="dots-game.gif" alt="Two players place dots on squared paper and surround each other's dots" width="400" align="left"></a>
+<a href="https://dmytrokutko.github.io/dots_game/"><img src="dots-match.gif" alt="Two players place dots on squared paper and surround each other's dots" width="400" align="left"></a>
 
 The pen-and-paper strategy game for 2–4 players, online or on one device. Surround the other dots, take them, and watch your own.
 
